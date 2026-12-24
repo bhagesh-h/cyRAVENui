@@ -1,0 +1,38 @@
+Package: cyRAVENui
+Type: Package
+Title: Window for cyRAVEN Results
+Version: 0.1.0
+Authors@R: person("Bhagesh", "Hunakunti", role = c("aut", "cre", "cph"),
+    email = "59648429+bhagesh-h@users.noreply.github.com",
+    comment = c(ORCID = "0000-0002-5957-8005"))
+Description: Opens a cyRAVEN results folder, or runs cyRAVEN on raw files, and
+    lets the user change plots, make new ones, run statistics, build figure
+    pages and export them. Every step is written to an R Markdown file that runs
+    without this package.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    bslib (>= 0.10.0),
+    callr,
+    codetools,
+    commonmark,
+    cyRAVEN,
+    data.table,
+    digest,
+    evaluate,
+    ggplot2,
+    grid,
+    gtable,
+    htmltools,
+    jsonlite,
+    knitr,
+    patchwork,
+    png,
+    R6,
+    shiny (>= 1.13.0),
+    svglite,
+    yaml,
+    zip
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3

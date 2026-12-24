@@ -1,0 +1,6 @@
+# The image with the source mounted instead of installed. Changes to R and to
+# inst/www are picked up when the container is started again.
+#   scripts/run.sh dev <project folder>
+FROM cyravenui:latest
+ENV CYRAVENUI_SOURCE=/src
+ENTRYPOINT ["Rscript", "/src/docker/dev.R"]
