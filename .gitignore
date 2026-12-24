@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+dist/
+build/
+node_modules/
+*.log
+/demo/
